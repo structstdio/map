@@ -1,0 +1,125 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "scalerank": 2,
+        "adm1_code": "BRA-599",
+        "diss_me": 599,
+        "adm1_cod_1": "BRA-599",
+        "iso_3166_2": "BR-",
+        "wikipedia": null,
+        "sr_sov_a3": "BRA",
+        "sr_adm0_a3": "BRA",
+        "iso_a2": "BR",
+        "adm0_sr": 1,
+        "admin0_lab": 2,
+        "name": "Distrito Federal",
+        "name_alt": null,
+        "name_local": null,
+        "type": "Distrito Federal",
+        "type_en": "Federal District",
+        "code_local": null,
+        "code_hasc": "BR.DF",
+        "note": null,
+        "hasc_maybe": null,
+        "region": null,
+        "region_cod": null,
+        "region_big": null,
+        "big_code": null,
+        "provnum_ne": 11,
+        "gadm_level": 1,
+        "check_me": 0,
+        "scaleran_1": 2,
+        "datarank": 1,
+        "abbrev": "D.F.",
+        "postal": "DF",
+        "area_sqkm": 0,
+        "sameascity": 7,
+        "labelrank": 7,
+        "featurec_1": "Admin-1 scale rank",
+        "admin": "Brazil",
+        "name_len": 16,
+        "mapcolor9": 5,
+        "mapcolor13": 7,
+        "featureclass": "Admin-1 scale rank"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.301971256231354,
+              -16.03918174902192
+            ],
+            [
+              -47.85547347461139,
+              -16.043664171067917
+            ],
+            [
+              -48.18127304758653,
+              -16.03918174902192
+            ],
+            [
+              -48.252816019065676,
+              -16.03017295961577
+            ],
+            [
+              -48.234820412910466,
+              -15.958849714707497
+            ],
+            [
+              -48.279589701727645,
+              -15.838241799950424
+            ],
+            [
+              -48.203773048444845,
+              -15.73543173743478
+            ],
+            [
+              -48.23932480761354,
+              -15.69087118885993
+            ],
+            [
+              -48.18127304758653,
+              -15.489953212445528
+            ],
+            [
+              -47.76614363721936,
+              -15.489953212445528
+            ],
+            [
+              -47.422348458089004,
+              -15.498940029194586
+            ],
+            [
+              -47.41357038158225,
+              -15.534733487591254
+            ],
+            [
+              -47.30624493803501,
+              -15.588280852915176
+            ],
+            [
+              -47.30624493803501,
+              -15.708647068444279
+            ],
+            [
+              -47.35102521318072,
+              -15.833737405247348
+            ],
+            [
+              -47.359792303358915,
+              -15.985612411040918
+            ],
+            [
+              -47.301971256231354,
+              -16.03918174902192
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

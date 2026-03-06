@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>地图数据可视化</title>
+    <script src="js/echarts.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            background: #0a0a1a;
+            overflow: hidden;
+        }
+
+        #map-container {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+        }
+
+        #map {
+            width: 100%;
+            height: 100%;
+        }
+
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 20px 40px;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.8) 0%, transparent 100%);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #00ffff;
+            text-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+            letter-spacing: 3px;
+        }
+
+        .back-btn {
+            padding: 10px 30px;
+            background: linear-gradient(135deg, #00ffff 0%, #0088ff 100%);
+            border: none;
+            border-radius: 20px;
+            color: #000;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+        }
+
+        .back-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+        }
+
+        .info-panel {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: rgba(0, 20, 40, 0.9);
+            border: 1px solid rgba(0, 255, 255, 0.3);
+            border-radius: 15px;
+            padding: 20px 30px;
+            backdrop-filter: blur(10px);
+            z-index: 100;
+            box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+        }
+
+        .info-title {
+            font-size: 16px;
+            color: #00ffff;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .info-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ffffff;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+
+        .stats-panel {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: rgba(0, 20, 40, 0.9);
+            border: 1px solid rgba(0, 255, 255, 0.3);
+            border-radius: 15px;
+            padding: 20px 30px;
+            backdrop-filter: blur(10px);
+            z-index: 100;
+            box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+        }
+
+        .stat-item {
+            margin-bottom: 15px;
+        }
+
+        .stat-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #8888ff;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .stat-value {
+            font-size: 20px;
+            font-weight: bold;
+            color: #00ffff;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+
+        .loading {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .loading-spinner {
+            width: 60px;
+            height: 60px;
+            border: 3px solid rgba(0, 255, 255, 0.3);
+            border-top-color: #00ffff;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        .loading-text {
+            font-size: 16px;
+            color: #00ffff;
+            letter-spacing: 2px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .particle {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: #00ffff;
+            border-radius: 50%;
+            animation: float 20s infinite;
+            opacity: 0.3;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.3;
+            }
+            90% {
+                opacity: 0.3;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+
+        .corner-decoration {
+            position: fixed;
+            width: 100px;
+            height: 100px;
+            border: 2px solid rgba(0, 255, 255, 0.3);
+            z-index: 50;
+        }
+
+        .corner-decoration.top-left {
+            top: 20px;
+            left: 20px;
+            border-right: none;
+            border-bottom: none;
+        }
+
+        .corner-decoration.top-right {
+            top: 20px;
+            right: 20px;
+            border-left: none;
+            border-bottom: none;
+        }
+
+        .corner-decoration.bottom-left {
+            bottom: 20px;
+            left: 20px;
+            border-right: none;
+            border-top: none;
+        }
+
+        .corner-decoration.bottom-right {
+            bottom: 20px;
+            right: 20px;
+            border-left: none;
+            border-top: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <div class="corner-decoration top-left"></div>
+    <div class="corner-decoration top-right"></div>
+    <div class="corner-decoration bottom-left"></div>
+    <div class="corner-decoration bottom-right"></div>
+    
+    <div class="header">
+        <h1 class="title" id="regionTitle">地图数据可视化</h1>
+        <button class="back-btn" onclick="window.location.href='index.html'">返回</button>
+    </div>
+    
+    <div class="loading" id="loading">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">加载中...</div>
+    </div>
+    
+    <div id="map-container">
+        <div id="map"></div>
+    </div>
+    
+    <div class="info-panel">
+        <div class="info-title">当前区域</div>
+        <div class="info-value" id="currentRegion">--</div>
+    </div>
+    
+    <div class="stats-panel">
+        <div class="stat-item">
+            <div class="stat-label">数据点数量</div>
+            <div class="stat-value" id="dataPoints">0</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-label">最大值</div>
+            <div class="stat-value" id="maxValue">0</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-label">平均值</div>
+            <div class="stat-value" id="avgValue">0</div>
+        </div>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const mapPath = urlParams.get('map');
+        const region = urlParams.get('region');
+        
+        const mapContainer = document.getElementById('map');
+        const loading = document.getElementById('loading');
+        const regionTitle = document.getElementById('regionTitle');
+        const currentRegion = document.getElementById('currentRegion');
+        
+        let myChart = null;
+        
+        function generateRandomData(featureCount) {
+            const data = [];
+            for (let i = 0; i < featureCount; i++) {
+                data.push({
+                    name: i.toString(),
+                    value: Math.floor(Math.random() * 1000) + 100
+                });
+            }
+            return data;
+        }
+        
+        function updateStats(data) {
+            const values = data.map(item => item.value);
+            const max = Math.max(...values);
+            const avg = Math.floor(values.reduce((a, b) => a + b, 0) / values.length);
+            
+            document.getElementById('dataPoints').textContent = data.length;
+            document.getElementById('maxValue').textContent = max.toLocaleString();
+            document.getElementById('avgValue').textContent = avg.toLocaleString();
+        }
+        
+        async function loadMap() {
+            try {
+                const geoJsonUrl = `assets/maps/${mapPath}/${region}.geo.json`;
+                const response = await fetch(geoJsonUrl);
+                
+                if (!response.ok) {
+                    throw new Error('Failed to load map data');
+                }
+                
+                const geoJson = await response.json();
+                
+                myChart = echarts.init(mapContainer);
+                
+                echarts.registerMap(region, geoJson);
+                
+                const featureCount = geoJson.features ? geoJson.features.length : 1;
+                const randomData = generateRandomData(featureCount);
+                updateStats(randomData);
+                
+                const option = {
+                    backgroundColor: 'transparent',
+                    tooltip: {
+                        trigger: 'item',
+                        backgroundColor: 'rgba(0, 20, 40, 0.9)',
+                        borderColor: '#00ffff',
+                        borderWidth: 1,
+                        textStyle: {
+                            color: '#ffffff',
+                            fontSize: 14
+                        },
+                        formatter: function(params) {
+                            if (params.value) {
+                                return `${params.name}<br/>数据值: ${params.value}`;
+                            }
+                            return params.name;
+                        }
+                    },
+                    visualMap: {
+                        min: 100,
+                        max: 1100,
+                        left: 'left',
+                        bottom: '20%',
+                        text: ['高', '低'],
+                        textStyle: {
+                            color: '#00ffff',
+                            fontSize: 12
+                        },
+                        inRange: {
+                            color: ['#0a1a3a', '#1a3a5a', '#2a5a8a', '#3a7aaa', '#4a9aca', '#5abaea', '#00ffff']
+                        },
+                        calculable: true
+                    },
+                    series: [{
+                        name: '数据分布',
+                        type: 'map',
+                        map: region,
+                        roam: true,
+                        zoom: 1.2,
+                        label: {
+                            show: true,
+                            color: '#ffffff',
+                            fontSize: 12,
+                            textShadowColor: '#000000',
+                            textShadowBlur: 2
+                        },
+                        emphasis: {
+                            label: {
+                                show: true,
+                                color: '#00ffff',
+                                fontSize: 14,
+                                fontWeight: 'bold'
+                            },
+                            itemStyle: {
+                                areaColor: '#00ffff',
+                                borderWidth: 2,
+                                borderColor: '#ffffff',
+                                shadowBlur: 20,
+                                shadowColor: '#00ffff'
+                            }
+                        },
+                        itemStyle: {
+                            borderColor: '#00ffff',
+                            borderWidth: 1,
+                            areaColor: '#0a1a3a',
+                            shadowBlur: 10,
+                            shadowColor: 'rgba(0, 255, 255, 0.3)'
+                        },
+                        data: randomData
+                    }],
+
+                };
+                
+                myChart.setOption(option);
+                
+                loading.style.display = 'none';
+                
+                window.addEventListener('resize', () => {
+                    myChart.resize();
+                });
+                
+            } catch (error) {
+                console.error('Error loading map:', error);
+                loading.innerHTML = `
+                    <div style="color: #ff4444; font-size: 18px; text-align: center;">
+                        加载失败<br/>
+                        <span style="font-size: 14px; color: #888;">${error.message}</span>
+                    </div>
+                `;
+            }
+        }
+        
+        if (mapPath && region) {
+            const displayName = region.replace('China-', '').replace(/-/g, ' ');
+            regionTitle.textContent = displayName;
+            currentRegion.textContent = displayName;
+            loadMap();
+        } else {
+            loading.innerHTML = `
+                <div style="color: #ff4444; font-size: 18px;">
+                    参数错误<br/>
+                    <span style="font-size: 14px; color: #888;">请返回重新选择</span>
+                </div>
+            `;
+        }
+        
+        const particlesContainer = document.getElementById('particles');
+        for (let i = 0; i < 50; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 20 + 's';
+            particle.style.animationDuration = (15 + Math.random() * 10) + 's';
+            particlesContainer.appendChild(particle);
+        }
+    </script>
+</body>
+</html>
