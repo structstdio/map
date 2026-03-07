@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ARG",
       "properties": {
-        "name": "Argentina"
+        "name": "阿根廷"
       },
       "geometry": {
         "type": "MultiPolygon",

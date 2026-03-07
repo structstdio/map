@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "HUN",
       "properties": {
-        "name": "Hungary"
+        "name": "匈牙利"
       },
       "geometry": {
         "type": "Polygon",

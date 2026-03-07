@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "HRV",
       "properties": {
-        "name": "Croatia"
+        "name": "克罗地亚"
       },
       "geometry": {
         "type": "Polygon",

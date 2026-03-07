@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "NOR",
       "properties": {
-        "name": "Norway"
+        "name": "挪威"
       },
       "geometry": {
         "type": "MultiPolygon",

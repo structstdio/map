@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "NZL",
       "properties": {
-        "name": "New Zealand"
+        "name": "新西兰"
       },
       "geometry": {
         "type": "MultiPolygon",

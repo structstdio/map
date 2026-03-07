@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "JOR",
       "properties": {
-        "name": "Jordan"
+        "name": "约旦"
       },
       "geometry": {
         "type": "Polygon",

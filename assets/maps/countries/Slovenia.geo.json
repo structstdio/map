@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "SVN",
       "properties": {
-        "name": "Slovenia"
+        "name": "斯洛文尼亚"
       },
       "geometry": {
         "type": "Polygon",

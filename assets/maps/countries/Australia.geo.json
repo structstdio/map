@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "AUS",
       "properties": {
-        "name": "Australia"
+        "name": "澳大利亚"
       },
       "geometry": {
         "type": "MultiPolygon",

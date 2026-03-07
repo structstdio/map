@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "RWA",
       "properties": {
-        "name": "Rwanda"
+        "name": "卢旺达"
       },
       "geometry": {
         "type": "Polygon",

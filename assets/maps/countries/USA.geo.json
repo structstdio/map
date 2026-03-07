@@ -5,7 +5,9 @@
       "type": "Feature",
       "id": "USA",
       "properties": {
-        "name": "United States of America"
+        "name": "美国",
+        "country": "美国",
+        "country_code": "USA"
       },
       "geometry": {
         "type": "MultiPolygon",

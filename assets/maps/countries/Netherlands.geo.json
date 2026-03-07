@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "NLD",
       "properties": {
-        "name": "Netherlands"
+        "name": "荷兰"
       },
       "geometry": {
         "type": "Polygon",

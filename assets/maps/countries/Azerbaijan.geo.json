@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "AZE",
       "properties": {
-        "name": "Azerbaijan"
+        "name": "阿塞拜疆"
       },
       "geometry": {
         "type": "MultiPolygon",

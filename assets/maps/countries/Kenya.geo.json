@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "KEN",
       "properties": {
-        "name": "Kenya"
+        "name": "肯尼亚"
       },
       "geometry": {
         "type": "Polygon",

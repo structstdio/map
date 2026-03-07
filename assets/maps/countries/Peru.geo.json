@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "PER",
       "properties": {
-        "name": "Peru"
+        "name": "秘鲁"
       },
       "geometry": {
         "type": "Polygon",

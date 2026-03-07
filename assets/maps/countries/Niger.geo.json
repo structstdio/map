@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "NER",
       "properties": {
-        "name": "Niger"
+        "name": "尼日尔"
       },
       "geometry": {
         "type": "Polygon",

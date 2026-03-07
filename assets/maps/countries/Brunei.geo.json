@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "BRN",
       "properties": {
-        "name": "Brunei"
+        "name": "文莱"
       },
       "geometry": {
         "type": "Polygon",

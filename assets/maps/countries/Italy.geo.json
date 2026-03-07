@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ITA",
       "properties": {
-        "name": "Italy"
+        "name": "意大利"
       },
       "geometry": {
         "type": "MultiPolygon",

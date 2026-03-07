@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "VEN",
       "properties": {
-        "name": "Venezuela"
+        "name": "委内瑞拉"
       },
       "geometry": {
         "type": "Polygon",

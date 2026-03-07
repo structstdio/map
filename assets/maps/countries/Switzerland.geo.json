@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "CHE",
       "properties": {
-        "name": "Switzerland"
+        "name": "瑞士"
       },
       "geometry": {
         "type": "Polygon",

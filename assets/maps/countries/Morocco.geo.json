@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "MAR",
       "properties": {
-        "name": "Morocco"
+        "name": "摩洛哥"
       },
       "geometry": {
         "type": "Polygon",

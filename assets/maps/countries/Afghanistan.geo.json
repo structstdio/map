@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "AFG",
       "properties": {
-        "name": "Afghanistan"
+        "name": "阿富汗"
       },
       "geometry": {
         "type": "Polygon",

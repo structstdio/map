@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "FJI",
       "properties": {
-        "name": "Fiji"
+        "name": "斐济"
       },
       "geometry": {
         "type": "MultiPolygon",

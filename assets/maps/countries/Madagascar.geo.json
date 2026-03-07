@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "MDG",
       "properties": {
-        "name": "Madagascar"
+        "name": "马达加斯加"
       },
       "geometry": {
         "type": "Polygon",

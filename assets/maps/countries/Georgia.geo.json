@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "GEO",
       "properties": {
-        "name": "Georgia"
+        "name": "格鲁吉亚"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "SLV",
       "properties": {
-        "name": "El Salvador"
+        "name": "萨尔瓦多"
       },
       "geometry": {
         "type": "Polygon",

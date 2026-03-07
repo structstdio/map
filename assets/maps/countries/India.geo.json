@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "IND",
       "properties": {
-        "name": "India"
+        "name": "印度"
       },
       "geometry": {
         "type": "Polygon",

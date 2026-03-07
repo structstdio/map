@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ISL",
       "properties": {
-        "name": "Iceland"
+        "name": "冰岛"
       },
       "geometry": {
         "type": "Polygon",

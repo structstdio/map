@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "DEU",
       "properties": {
-        "name": "Germany"
+        "name": "德国"
       },
       "geometry": {
         "type": "Polygon",

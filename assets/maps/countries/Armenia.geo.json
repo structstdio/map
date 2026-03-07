@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ARM",
       "properties": {
-        "name": "Armenia"
+        "name": "亚美尼亚"
       },
       "geometry": {
         "type": "Polygon",

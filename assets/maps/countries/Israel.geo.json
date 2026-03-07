@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ISR",
       "properties": {
-        "name": "Israel"
+        "name": "以色列"
       },
       "geometry": {
         "type": "Polygon",

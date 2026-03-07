@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "CAN",
       "properties": {
-        "name": "Canada"
+        "name": "加拿大"
       },
       "geometry": {
         "type": "MultiPolygon",

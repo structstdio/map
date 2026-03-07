@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "BWA",
       "properties": {
-        "name": "Botswana"
+        "name": "博茨瓦纳"
       },
       "geometry": {
         "type": "Polygon",

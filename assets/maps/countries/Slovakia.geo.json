@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "SVK",
       "properties": {
-        "name": "Slovakia"
+        "name": "斯洛伐克"
       },
       "geometry": {
         "type": "Polygon",

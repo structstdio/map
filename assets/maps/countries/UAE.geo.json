@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ARE",
       "properties": {
-        "name": "United Arab Emirates"
+        "name": "阿联酋"
       },
       "geometry": {
         "type": "Polygon",

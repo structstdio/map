@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "THA",
       "properties": {
-        "name": "Thailand"
+        "name": "泰国"
       },
       "geometry": {
         "type": "Polygon",

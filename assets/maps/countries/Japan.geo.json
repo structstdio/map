@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "JPN",
       "properties": {
-        "name": "Japan"
+        "name": "日本"
       },
       "geometry": {
         "type": "MultiPolygon",

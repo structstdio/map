@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "FIN",
       "properties": {
-        "name": "Finland"
+        "name": "芬兰"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "PAN",
       "properties": {
-        "name": "Panama"
+        "name": "巴拿马"
       },
       "geometry": {
         "type": "Polygon",

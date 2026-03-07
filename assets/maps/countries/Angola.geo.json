@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "AGO",
       "properties": {
-        "name": "Angola"
+        "name": "安哥拉"
       },
       "geometry": {
         "type": "MultiPolygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ROU",
       "properties": {
-        "name": "Romania"
+        "name": "罗马尼亚"
       },
       "geometry": {
         "type": "Polygon",

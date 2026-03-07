@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "PRI",
       "properties": {
-        "name": "Puerto Rico"
+        "name": "波多黎各"
       },
       "geometry": {
         "type": "Polygon",

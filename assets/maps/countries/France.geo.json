@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "FRA",
       "properties": {
-        "name": "France"
+        "name": "法国"
       },
       "geometry": {
         "type": "MultiPolygon",

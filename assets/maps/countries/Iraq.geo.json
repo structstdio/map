@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "IRQ",
       "properties": {
-        "name": "Iraq"
+        "name": "伊拉克"
       },
       "geometry": {
         "type": "Polygon",

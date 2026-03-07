@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "HTI",
       "properties": {
-        "name": "Haiti"
+        "name": "海地"
       },
       "geometry": {
         "type": "Polygon",

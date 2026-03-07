@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "BGD",
       "properties": {
-        "name": "Bangladesh"
+        "name": "孟加拉国"
       },
       "geometry": {
         "type": "Polygon",

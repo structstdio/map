@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "GTM",
       "properties": {
-        "name": "Guatemala"
+        "name": "危地马拉"
       },
       "geometry": {
         "type": "Polygon",

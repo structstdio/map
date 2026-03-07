@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "TUN",
       "properties": {
-        "name": "Tunisia"
+        "name": "突尼斯"
       },
       "geometry": {
         "type": "Polygon",

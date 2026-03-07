@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "EST",
       "properties": {
-        "name": "Estonia"
+        "name": "爱沙尼亚"
       },
       "geometry": {
         "type": "Polygon",

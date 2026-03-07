@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "MNG",
       "properties": {
-        "name": "Mongolia"
+        "name": "蒙古"
       },
       "geometry": {
         "type": "Polygon",

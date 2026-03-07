@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "NPL",
       "properties": {
-        "name": "Nepal"
+        "name": "尼泊尔"
       },
       "geometry": {
         "type": "Polygon",

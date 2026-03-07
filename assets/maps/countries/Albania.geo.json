@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ALB",
       "properties": {
-        "name": "Albania"
+        "name": "阿尔巴尼亚"
       },
       "geometry": {
         "type": "Polygon",

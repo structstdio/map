@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "LUX",
       "properties": {
-        "name": "Luxembourg"
+        "name": "卢森堡"
       },
       "geometry": {
         "type": "Polygon",

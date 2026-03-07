@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "YEM",
       "properties": {
-        "name": "Yemen"
+        "name": "也门"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "UKR",
       "properties": {
-        "name": "Ukraine"
+        "name": "乌克兰"
       },
       "geometry": {
         "type": "Polygon",

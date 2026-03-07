@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "GBR",
       "properties": {
-        "name": "United Kingdom"
+        "name": "英国"
       },
       "geometry": {
         "type": "MultiPolygon",

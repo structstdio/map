@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "GRC",
       "properties": {
-        "name": "Greece"
+        "name": "希腊"
       },
       "geometry": {
         "type": "MultiPolygon",

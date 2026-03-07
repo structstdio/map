@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "KHM",
       "properties": {
-        "name": "Cambodia"
+        "name": "柬埔寨"
       },
       "geometry": {
         "type": "Polygon",

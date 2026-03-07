@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "LBY",
       "properties": {
-        "name": "Libya"
+        "name": "利比亚"
       },
       "geometry": {
         "type": "Polygon",

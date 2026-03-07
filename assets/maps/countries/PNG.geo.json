@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "PNG",
       "properties": {
-        "name": "Papua New Guinea"
+        "name": "巴布亚新几内亚"
       },
       "geometry": {
         "type": "MultiPolygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "SLB",
       "properties": {
-        "name": "Solomon Islands"
+        "name": "所罗门群岛"
       },
       "geometry": {
         "type": "MultiPolygon",

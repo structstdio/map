@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "IDN",
       "properties": {
-        "name": "Indonesia"
+        "name": "印度尼西亚"
       },
       "geometry": {
         "type": "MultiPolygon",

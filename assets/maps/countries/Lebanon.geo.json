@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "LBN",
       "properties": {
-        "name": "Lebanon"
+        "name": "黎巴嫩"
       },
       "geometry": {
         "type": "Polygon",

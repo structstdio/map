@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "GHA",
       "properties": {
-        "name": "Ghana"
+        "name": "加纳"
       },
       "geometry": {
         "type": "Polygon",

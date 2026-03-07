@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "MDA",
       "properties": {
-        "name": "Moldova"
+        "name": "摩尔多瓦"
       },
       "geometry": {
         "type": "Polygon",

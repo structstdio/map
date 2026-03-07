@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "QAT",
       "properties": {
-        "name": "Qatar"
+        "name": "卡塔尔"
       },
       "geometry": {
         "type": "Polygon",

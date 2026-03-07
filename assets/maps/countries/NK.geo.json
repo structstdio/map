@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "PRK",
       "properties": {
-        "name": "North Korea"
+        "name": "朝鲜"
       },
       "geometry": {
         "type": "Polygon",

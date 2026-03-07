@@ -192,7 +192,7 @@
                         </select>
                     </div>
                 </div>
-                <div class="select-row">
+                <div class="select-row" id="regionRow">
                     <label class="select-label">区域：</label>
                     <div class="select-wrapper">
                         <select class="region-select" id="regionSelect" disabled>
@@ -364,6 +364,7 @@
             'Sweden': '瑞典',
             'Switzerland': '瑞士',
             'Syria': '叙利亚',
+            'World': '世界地图',
             'Taiwan': '台湾',
             'Tajikistan': '塔吉克斯坦',
             'Thailand': '泰国',
@@ -486,7 +487,7 @@
 
         // countries目录下的所有国家（文件名）
         const countriesList = [
-            'Afghanistan', 'Albania', 'Algeria', 'Angola', 'Antarctica', 'Argentina', 'Armenia', 'Australia',
+            'World', 'Afghanistan', 'Albania', 'Algeria', 'Angola', 'Antarctica', 'Argentina', 'Armenia', 'Australia',
             'Austria', 'Azerbaijan', 'Bangladesh', 'Belarus', 'Belgium', 'Belize', 'Benin', 'Bermuda',
             'Bhutan', 'Bolivia', 'BH', 'Botswana', 'Brazil', 'Brunei', 'Bulgaria',
             'BF', 'Burundi', 'Cambodia', 'Cameroon', 'Canada', 'CAR', 'Chad',
@@ -665,7 +666,17 @@
         // 国家选择变化事件
         countrySelect.addEventListener('change', () => {
             const selectedCountry = countrySelect.value;
-            populateRegions(selectedCountry);
+            const regionRow = document.getElementById('regionRow');
+
+            if (selectedCountry === 'World') {
+                // 选择世界地图时隐藏区域选择
+                regionRow.style.display = 'none';
+                regionSelect.value = '';
+            } else {
+                // 选择其他国家时显示区域选择
+                regionRow.style.display = 'flex';
+                populateRegions(selectedCountry);
+            }
         });
 
         // 确定按钮点击事件

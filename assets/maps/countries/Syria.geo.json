@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "SYR",
       "properties": {
-        "name": "Syria"
+        "name": "叙利亚"
       },
       "geometry": {
         "type": "Polygon",

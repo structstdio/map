@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "JAM",
       "properties": {
-        "name": "Jamaica"
+        "name": "牙买加"
       },
       "geometry": {
         "type": "Polygon",

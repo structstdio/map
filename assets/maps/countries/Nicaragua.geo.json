@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "NIC",
       "properties": {
-        "name": "Nicaragua"
+        "name": "尼加拉瓜"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ETH",
       "properties": {
-        "name": "Ethiopia"
+        "name": "埃塞俄比亚"
       },
       "geometry": {
         "type": "Polygon",

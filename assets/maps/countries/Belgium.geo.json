@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "BEL",
       "properties": {
-        "name": "Belgium"
+        "name": "比利时"
       },
       "geometry": {
         "type": "Polygon",

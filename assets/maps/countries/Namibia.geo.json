@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "NAM",
       "properties": {
-        "name": "Namibia"
+        "name": "纳米比亚"
       },
       "geometry": {
         "type": "Polygon",

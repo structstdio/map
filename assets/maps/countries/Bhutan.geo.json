@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "BTN",
       "properties": {
-        "name": "Bhutan"
+        "name": "不丹"
       },
       "geometry": {
         "type": "Polygon",

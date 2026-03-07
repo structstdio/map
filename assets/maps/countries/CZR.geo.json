@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "CZE",
       "properties": {
-        "name": "Czech Republic"
+        "name": "捷克"
       },
       "geometry": {
         "type": "Polygon",

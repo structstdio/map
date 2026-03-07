@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ZMB",
       "properties": {
-        "name": "Zambia"
+        "name": "赞比亚"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "DNK",
       "properties": {
-        "name": "Denmark"
+        "name": "丹麦"
       },
       "geometry": {
         "type": "MultiPolygon",

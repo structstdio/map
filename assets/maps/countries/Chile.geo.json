@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "CHL",
       "properties": {
-        "name": "Chile"
+        "name": "智利"
       },
       "geometry": {
         "type": "MultiPolygon",

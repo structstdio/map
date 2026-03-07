@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "LTU",
       "properties": {
-        "name": "Lithuania"
+        "name": "立陶宛"
       },
       "geometry": {
         "type": "Polygon",

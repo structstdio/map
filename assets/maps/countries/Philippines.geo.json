@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "PHL",
       "properties": {
-        "name": "Philippines"
+        "name": "菲律宾"
       },
       "geometry": {
         "type": "MultiPolygon",

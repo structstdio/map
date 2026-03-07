@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "IRL",
       "properties": {
-        "name": "Ireland"
+        "name": "爱尔兰"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "EGY",
       "properties": {
-        "name": "Egypt"
+        "name": "埃及"
       },
       "geometry": {
         "type": "Polygon",

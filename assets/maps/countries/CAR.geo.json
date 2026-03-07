@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "CAF",
       "properties": {
-        "name": "Central African Republic"
+        "name": "中非"
       },
       "geometry": {
         "type": "Polygon",

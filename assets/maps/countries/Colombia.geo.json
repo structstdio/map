@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "COL",
       "properties": {
-        "name": "Colombia"
+        "name": "哥伦比亚"
       },
       "geometry": {
         "type": "Polygon",

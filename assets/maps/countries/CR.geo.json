@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "CRI",
       "properties": {
-        "name": "Costa Rica"
+        "name": "哥斯达黎加"
       },
       "geometry": {
         "type": "Polygon",

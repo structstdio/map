@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "PRT",
       "properties": {
-        "name": "Portugal"
+        "name": "葡萄牙"
       },
       "geometry": {
         "type": "Polygon",

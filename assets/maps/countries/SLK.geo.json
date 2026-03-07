@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "LKA",
       "properties": {
-        "name": "Sri Lanka"
+        "name": "斯里兰卡"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "BLR",
       "properties": {
-        "name": "Belarus"
+        "name": "白俄罗斯"
       },
       "geometry": {
         "type": "Polygon",

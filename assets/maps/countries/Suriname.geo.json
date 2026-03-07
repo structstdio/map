@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "SUR",
       "properties": {
-        "name": "Suriname"
+        "name": "苏里南"
       },
       "geometry": {
         "type": "Polygon",

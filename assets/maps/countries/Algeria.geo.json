@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "DZA",
       "properties": {
-        "name": "Algeria"
+        "name": "阿尔及利亚"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "LAO",
       "properties": {
-        "name": "Laos"
+        "name": "老挝"
       },
       "geometry": {
         "type": "Polygon",

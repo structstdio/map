@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "KOR",
       "properties": {
-        "name": "South Korea"
+        "name": "韩国"
       },
       "geometry": {
         "type": "Polygon",

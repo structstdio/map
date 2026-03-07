@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "NGA",
       "properties": {
-        "name": "Nigeria"
+        "name": "尼日利亚"
       },
       "geometry": {
         "type": "Polygon",

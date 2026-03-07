@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "CYP",
       "properties": {
-        "name": "Cyprus"
+        "name": "塞浦路斯"
       },
       "geometry": {
         "type": "Polygon",

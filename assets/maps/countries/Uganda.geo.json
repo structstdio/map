@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "UGA",
       "properties": {
-        "name": "Uganda"
+        "name": "乌干达"
       },
       "geometry": {
         "type": "Polygon",

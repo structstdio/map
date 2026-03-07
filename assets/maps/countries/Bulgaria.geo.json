@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "BGR",
       "properties": {
-        "name": "Bulgaria"
+        "name": "保加利亚"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "GUF",
       "properties": {
-        "name": "French Guiana"
+        "name": "法属圭亚那"
       },
       "geometry": {
         "type": "Polygon",

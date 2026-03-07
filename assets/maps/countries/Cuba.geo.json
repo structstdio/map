@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "CUB",
       "properties": {
-        "name": "Cuba"
+        "name": "古巴"
       },
       "geometry": {
         "type": "Polygon",

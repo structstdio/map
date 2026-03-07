@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "MMR",
       "properties": {
-        "name": "Myanmar"
+        "name": "缅甸"
       },
       "geometry": {
         "type": "Polygon",

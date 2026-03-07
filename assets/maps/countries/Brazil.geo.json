@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "BRA",
       "properties": {
-        "name": "Brazil"
+        "name": "巴西"
       },
       "geometry": {
         "type": "Polygon",

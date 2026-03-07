@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "MYS",
       "properties": {
-        "name": "Malaysia"
+        "name": "马来西亚"
       },
       "geometry": {
         "type": "MultiPolygon",

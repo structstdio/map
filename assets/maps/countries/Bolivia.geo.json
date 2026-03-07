@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "BOL",
       "properties": {
-        "name": "Bolivia"
+        "name": "玻利维亚"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "MEX",
       "properties": {
-        "name": "Mexico"
+        "name": "墨西哥"
       },
       "geometry": {
         "type": "Polygon",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "GUY",
       "properties": {
-        "name": "Guyana"
+        "name": "圭亚那"
       },
       "geometry": {
         "type": "Polygon",

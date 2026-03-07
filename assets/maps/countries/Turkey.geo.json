@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "TUR",
       "properties": {
-        "name": "Turkey"
+        "name": "土耳其"
       },
       "geometry": {
         "type": "MultiPolygon",

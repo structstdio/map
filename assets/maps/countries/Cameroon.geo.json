@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "CMR",
       "properties": {
-        "name": "Cameroon"
+        "name": "喀麦隆"
       },
       "geometry": {
         "type": "Polygon",

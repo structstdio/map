@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "VUT",
       "properties": {
-        "name": "Vanuatu"
+        "name": "瓦努阿图"
       },
       "geometry": {
         "type": "MultiPolygon",

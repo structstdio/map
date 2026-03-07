@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "SDN",
       "properties": {
-        "name": "Sudan"
+        "name": "苏丹"
       },
       "geometry": {
         "type": "Polygon",

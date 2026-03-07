@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "ESP",
       "properties": {
-        "name": "Spain"
+        "name": "西班牙"
       },
       "geometry": {
         "type": "Polygon",

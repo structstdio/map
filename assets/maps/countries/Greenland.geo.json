@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "GRL",
       "properties": {
-        "name": "Greenland"
+        "name": "格陵兰"
       },
       "geometry": {
         "type": "Polygon",

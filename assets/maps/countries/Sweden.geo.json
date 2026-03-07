@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "SWE",
       "properties": {
-        "name": "Sweden"
+        "name": "瑞典"
       },
       "geometry": {
         "type": "MultiPolygon",

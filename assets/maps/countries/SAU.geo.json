@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "SAU",
       "properties": {
-        "name": "Saudi Arabia"
+        "name": "沙特阿拉伯"
       },
       "geometry": {
         "type": "Polygon",

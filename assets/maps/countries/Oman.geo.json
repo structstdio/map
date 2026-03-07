@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "OMN",
       "properties": {
-        "name": "Oman"
+        "name": "阿曼"
       },
       "geometry": {
         "type": "MultiPolygon",

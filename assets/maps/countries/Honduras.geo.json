@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "HND",
       "properties": {
-        "name": "Honduras"
+        "name": "洪都拉斯"
       },
       "geometry": {
         "type": "Polygon",
